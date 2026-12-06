@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+backend/.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.playwright-cli/
+
+# OS
+.DS_Store
+
+.playwright-cli
